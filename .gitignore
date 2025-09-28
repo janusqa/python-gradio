@@ -168,3 +168,5 @@ assets/
 **/dist
 **/*-shm
 **/*-wal
+
+/data
